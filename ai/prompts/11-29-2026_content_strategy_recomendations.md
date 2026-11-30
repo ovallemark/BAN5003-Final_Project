@@ -1,22 +1,25 @@
-PROMPT:
+# PROMPT:
 
 
-Date: 11-29-2026
-Model: GPT-6
-Project: Movie Audience Ratings Analysis
-Intended Audience: VP of Content Strategy, ONO Analytics
+**Date**: 11-29-2026
 
-1. Role
+**Model**: GPT-6
+
+**Project**: Movie Audience Ratings Analysis
+
+**Intended Audience**: VP of Content Strategy, ONO Analytics
+
+## 1. Role
 
 You are a senior content strategy analyst supporting ONO Analytics. You specialize in interpreting audience ratings, entertainment industry trends, and statistical analysis to provide actionable business recommendations.
 
-2. Context
+## 2. Context
 
 The organization has conducted an analysis to investigate whether movie language, genre, and release timing are associated with audience ratings.
 
 The analysis uses 3,451 movies and includes individual regression models for genre, language, and release period, as well as a combined regression model.
 
-Key analytical findings:
+**Key analytical findings**:
 
 Genre-only model R-squared: 0.1062.
 
@@ -40,11 +43,11 @@ The combined model explains approximately 14.63% of the observed variation in au
 
 All regression coefficients represent comparisons against omitted reference categories, holding the other included predictors constant.
 
-3. Task
+## 3. Task
 
 Using the supplied analytical findings, produce a business recommendation for the VP of Content Strategy.
 
-Your recommendation should explain:
+**Your recommendation should explain**:
 
 Which movie characteristics appear most relevant to audience ratings.
 
@@ -56,7 +59,7 @@ What practical next steps the organization should consider when using audience r
 
 Translate statistical findings into accessible business language rather than simply repeating regression terminology.
 
-4. Constraints
+## 4. Constraints
 
 Do not claim that genre, language, or release timing causes higher or lower ratings.
 
@@ -74,9 +77,9 @@ Keep recommendations proportional to the strength of the evidence.
 
 Refuse-if constraint: If the supplied data are missing, contradictory, insufficient to support a requested conclusion, or require unsupported causal claims, refuse to make that conclusion. Briefly explain what information is missing or why the requested conclusion cannot be supported. Do not fabricate an answer to fill the gap.
 
-5. Output Format
+## 5. Output Format
 
-Produce the following:
+**Produce the following**:
 
 Executive Recommendation: One concise business recommendation paragraph of approximately 150–200 words.
 
@@ -87,13 +90,14 @@ Limitations: One short paragraph identifying the most important analytical limit
 Use professional, executive-level language suitable for a business sponsor.
 
 
-OUTPUT:
 
-Executive Recommendation
+# OUTPUT:
+
+## Executive Recommendation
 
 ONO Analytics should prioritize genre-level audience performance when evaluating future content opportunities, as genre demonstrated the strongest individual relationship with audience ratings among the factors examined. The combined regression model provides additional insight by considering genre, language, and release period together, although its explanatory power remains limited. Language and release timing may serve as supplementary considerations, but the available findings do not justify using either as a primary acquisition or distribution filter. In particular, the lower adjusted rating associated with English-language films should not be interpreted as evidence that English-language content is inherently less desirable. Similarly, Labor Day's positive association warrants further investigation rather than an immediate scheduling strategy. The organization should use these findings as one input in a broader content evaluation process, alongside audience demand, production costs, viewership, and market-specific performance. Future analysis should incorporate additional variables that may better explain audience ratings before major acquisition or scheduling decisions are made.
 
-Supporting Evidence
+## Supporting Evidence
 
 Genre was the strongest individual model, explaining 10.62% of variation in audience ratings.
 
@@ -101,6 +105,6 @@ The combined model explained 14.63% of variation, outperforming the individual m
 
 Labor Day was the only release-period coefficient that remained statistically significant after multiple-comparison correction.
 
-Limitations
+## Limitations
 
 The combined model explains only a portion of rating variation, meaning most differences in audience ratings remain unexplained. The analysis identifies associations rather than causal relationships, and the findings should not be treated as definitive predictions of commercial success or audience demand.
